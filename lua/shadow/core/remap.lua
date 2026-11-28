@@ -106,5 +106,9 @@ keymap.set("n", "<C-z>", function() require("snacks").zen() end, nopts)
 -- File Explorer
 keymap.set("n", "<leader>e", function() require("snacks").picker.explorer() end, nopts)
 
+-- Dired
+keymap.set("n", "<leader>d", ":Dired", nopts)
+keymap.set("n", "<C-x><C-x>", ":Dired", nopts)
+
 -- Terminal
 keymap.set({ "n", "x", "t", "i" }, "<C-t>", function() require("snacks").terminal.toggle() end, nopts)
