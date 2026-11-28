@@ -108,15 +108,3 @@ keymap.set("n", "<leader>e", function() require("snacks").picker.explorer() end,
 
 -- Terminal
 keymap.set({ "n", "x", "t", "i" }, "<C-t>", function() require("snacks").terminal.toggle() end, nopts)
-
-
--- Obsidian
-keymap.set("n", "<leader>os", ":Obsidian quick_switch<CR>")
-keymap.set("n", "<leader>on", ":Obsidian new<CR>")
-keymap.set("n", "<leader>oo", ":cd ~/.obsidian/Notes/<CR>")
-vim.api.nvim_create_autocmd("User", {
-	pattern = "ObsidianNoteEnter",
-	callback = function()
-		keymap.set("n", "<leader>oc", ":Obsidian toggle_checkbox<CR>")
-	end
-})

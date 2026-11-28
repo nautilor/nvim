@@ -144,14 +144,6 @@ Active in Java buffers. Commands: `JavaRun`, `JavaRunSpring`, `JavaRunQuarkus`, 
 | `<F5>` `<F9>` `<F10>` `<F11>` `<F12>` | DAP continue / breakpoint / over / into / out |
 | `<leader>du`, `<leader>de` | DAP UI toggle / eval |
 
-### Notes (Obsidian)
-
-| Key | Action |
-|-----|--------|
-| `<leader>os` | Quick switch |
-| `<leader>on` | New note |
-| `<leader>oo` | cd to `~/.obsidian/Notes/` |
-| `<leader>oc` | Toggle checkbox (inside a note) |
 
 ### Noting (local module)
 
